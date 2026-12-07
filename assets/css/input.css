@@ -1,0 +1,31 @@
+/*
+ * assets/css/input.css — ENTRADA de Tailwind CSS v4
+ * Compilar con:  npm install   y luego   npm run build:css
+ * Genera assets/css/styles.css (el archivo que carga includes/header.php).
+ */
+@import "tailwindcss";
+
+/* Dónde buscar las clases utilizadas */
+@source "../../index.php";
+@source "../../includes";
+@source "../../modules";
+
+/* Paleta propia del proyecto: genera bg-pasteles-500, text-pasteles-800, etc. */
+@theme {
+    --color-pasteles-50:  #fdf8f6;
+    --color-pasteles-100: #f2e8e5;
+    --color-pasteles-200: #eaddd7;
+    --color-pasteles-300: #e0cec7;
+    --color-pasteles-400: #d2bab0;
+    --color-pasteles-500: #bfa094;
+    --color-pasteles-600: #a18072;
+    --color-pasteles-700: #977669;
+    --color-pasteles-800: #846358;
+    --color-pasteles-900: #43302b;
+}
+
+@layer base {
+    body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+}

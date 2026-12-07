@@ -1,0 +1,9 @@
+# config/mysql-backup.cnf
+# Credenciales que leen 06_backup.sh y 07_restore.sh (--defaults-extra-file).
+# El usuario app_backup se crea en sql/03_users_roles.sql.
+# Si algo falla con este usuario en tu equipo, puedes usar temporalmente
+# root (en Laragon viene sin contraseña):  user=root   y   password=
+[client]
+user=app_backup
+password=BackupPasteles2025!
+host=localhost
